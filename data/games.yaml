@@ -1057,7 +1057,7 @@
 - 100%: false
   Company: Clover Bite
   DLC: false
-  Hours Played: 30
+  Hours Played: 32
   Icon ID: '30103'
   Physical: false
   Platform: PC
@@ -2170,6 +2170,18 @@
   Rating: 3.5
   Title: 'Mortal Shell: Enhanced Edition'
   Year: '2020'
+- 100%: false
+  Company: Cold Symmetry
+  DLC: false
+  Hours Played: 31
+  Icon ID: '30301'
+  Physical: false
+  Platform: PC
+  Platinum: false
+  Playthroughs: -1
+  Rating: 4.5
+  Title: Mortal Shell II
+  Year: '2026'
 - 100%: true
   Company: SMG Studio
   DLC: false
@@ -2219,7 +2231,19 @@
   Title: Myst
   Year: '2021'
 - 100%: false
-  Company: Ubisoft
+  Company: Presto Studios
+  DLC: false
+  Hours Played: 5
+  Icon ID: '5'
+  Physical: false
+  Platform: PC
+  Platinum: false
+  Playthroughs: 1
+  Rating: 3.5
+  Title: 'Myst III: Exile'
+  Year: '2001'
+- 100%: false
+  Company: Presto Studios
   DLC: false
   Hours Played: 30
   Icon ID: '5'
@@ -3145,7 +3169,7 @@
 - 100%: false
   Company: Toys for Bob
   DLC: false
-  Hours Played: 15
+  Hours Played: 23
   Icon ID: '806'
   Physical: false
   Platform: PC
@@ -3637,7 +3661,7 @@
 - 100%: true
   Company: Konami
   DLC: false
-  Hours Played: 65
+  Hours Played: 68
   Icon ID: '10200'
   Physical: true
   Platform: PlayStation 1
@@ -4201,12 +4225,24 @@
 - 100%: false
   Company: Digital Extremes
   DLC: false
+  Hours Played: 74
+  Icon ID: '10500'
+  Physical: false
+  Platform: PC
+  Platinum: false
+  Playthroughs: -1
+  Rating: 4.0
+  Title: Warframe
+  Year: '2013'
+- 100%: false
+  Company: Digital Extremes
+  DLC: false
   Hours Played: 72
   Icon ID: '10500'
   Physical: false
   Platform: PlayStation 4
   Platinum: false
-  Playthroughs: 1
+  Playthroughs: 0
   Rating: 4.0
   Title: Warframe
   Year: '2018'
@@ -4218,7 +4254,7 @@
   Physical: false
   Platform: Nintendo Switch
   Platinum: false
-  Playthroughs: 1
+  Playthroughs: 0
   Rating: 4.0
   Title: Warframe
   Year: '2018'
